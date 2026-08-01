@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background">
+      <span class="sparkle sparkle-1">✦</span>
+      <span class="sparkle sparkle-2">✦</span>
+      <span class="sparkle sparkle-3">✦</span>
+      <span class="heart float-1">💖</span>
+      <span class="heart float-2">💗</span>
+      <span class="heart float-3">💕</span>
+    </div>
+
+    <main class="card">
+      <div class="top-badge">💖 Carta especial para Sofi 💖</div>
+
+      <section id="unlockScreen" class="unlock-screen active">
+        <div class="slide-content">
+          <p class="eyebrow">🔐 Desbloquea la carta</p>
+          <h1>Resuelve 3 acertijos</h1>
+          <p class="message">
+            Cada respuesta correcta te acercará a la sorpresa más bonita para tu día.
+          </p>
+
+          <div class="riddle-list">
+            <div class="riddle-card">
+              <p>1. ¿Qué tiene un arcoíris y viaja por el espacio?</p>
+              <input class="riddle-input" type="text" placeholder="Tu respuesta" data-answer="nyan cat" />
+              <button class="check-btn" type="button">Comprobar</button>
+            </div>
+
+            <div class="riddle-card">
+              <p>2. ¿Qué personaje es masoquista pero ama mucho a su novio (es la prota de un anime)?</p>
+              <input class="riddle-input" type="text" placeholder="Tu respuesta" data-answer="hori" />
+              <button class="check-btn" type="button">Comprobar</button>
+            </div>
+
+            <div class="riddle-card">
+              <p>3. (Para ver si sabes) ¿Qué anime le gusta más a tu amigo Yoshua? (Pista: trata de piratas)</p>
+              <input class="riddle-input" type="text" placeholder="Tu respuesta" data-answer="one piece" />
+              <button class="check-btn" type="button">Comprobar</button>
+            </div>
+          </div>
+
+          <div id="unlockMessage" class="unlock-message">Llevas 0 de 3 acertijos.</div>
+          <button id="unlockBtn" class="next-btn hidden" type="button">Abrir la carta</button>
+        </div>
+      </section>
+
+      <section id="slidesWrapper" class="slides-wrapper">
+        <section class="slide active" data-slide="0">
+          <div class="slide-content">
+            <p class="eyebrow">✨ Feliz cumpleaños ✨</p>
+            <h1>¡Feliz cumple, Sofi!</h1>
+            <p class="message">
+              Hoy quiero recordarte lo increíble que eres, lo mucho me alegra conversar con tigo cada día y lo especial que es tenerte como amiga.
+            </p>
+            <button class="next-btn" type="button" data-next="1">Siguiente</button>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="1">
+          <div class="slide-content">
+            <p class="eyebrow">📸 La cumplañera</p>
+            <h2>Pulguita</h2>
+            <p class="message">
+              Mi pequeña pulguita, te quiero muchísimo. Quiero que sepaas que eres alguien increible y muy alegre , atenta alguien especial para mi y que siempre tendras un lugar en mi corazon. 
+            </p>
+            <div class="photo-frame">
+              <img src="imagenes/Sofi.jpg" alt="Foto de Sofi" />
+            </div>
+            <button class="next-btn" type="button" data-next="2">Siguiente</button>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="2">
+          <div class="slide-content">
+            <p class="eyebrow">🎵 Tus gustos</p>
+            <h2>Los gutos de una NUB</h2>
+            <div class="media-grid">
+              <div class="media-card">
+                <h3>Felicitaciones (Primera vez q escucharas un audio mio sjjsjsj) </h3>
+                <audio controls preload="none">
+                  <source src="palabras/WhatsApp Audio 2026-07-31 at 7.10.16 PM.ogg" type="audio/ogg" />
+                  Tu navegador no soporta audio.
+                </audio>
+                <p>Pequeñas palabras de tu amigo Yoshi.</p>
+              </div>
+              <div class="media-card">
+                <h3>Pequeños gutso de sofi</h3>
+                <div class="carousel">
+                  <button class="carousel-btn" type="button" data-direction="prev">◀</button>
+                  <div class="carousel-track">
+                    <div class="carousel-item active">
+                      <span>El goat</span>
+                      <img src="imagenes/nian cat.png" alt="Nyan Cat" />
+                    </div>
+                    <div class="carousel-item">
+                      <span>Tu anime favorito</span>
+                      <img src="imagenes/hori.jpe" alt="Hori" />
+                    </div>
+                    <div class="carousel-item">
+                      <span>El que no ganó ningún mundial</span>
+                      <img src="imagenes/cr7.jpe" alt="Cristiano Ronaldo" />
+                    </div>
+                    <div class="carousel-item">
+                      <span>Equipo favorito</span>
+                      <img src="imagenes/real madrid.webp" alt="Real Madrid" />
+                    </div>
+                    <div class="carousel-item">
+                      <span>Cantante favorita</span>
+                      <img src="imagenes/momo.jpe" alt="Momo" />
+                    </div>
+                    <div class="carousel-item">
+                      <span>No sé por qué te gusta L (Pero hay esta)</span>
+                      <img src="imagenes/l.webp" alt="L" />
+                    </div>
+                  </div>
+                  <button class="carousel-btn" type="button" data-direction="next">▶</button>
+                </div>
+              </div>
+            </div>
+            <button class="next-btn" type="button" data-next="3">Siguiente</button>
+          </div>
+        </section>
+
+        <section class="slide" data-slide="3">
+          <div class="slide-content">
+            <p class="eyebrow">💞 Siempre contigo</p>
+            <h2>Siempre estaré para ti</h2>
+            <p class="message">
+              Te querré mucho siempre, y quiero que sepas que siempre estaré para ti, en los buenos momentos y en los más difíciles y que sepas que siempre puedes contarme lo que sea.
+            </p>
+            <label class="note-label" for="messageBox">Unas palabras de agradecimiento:</label>
+           <label class="note-label" for="messageBox">Quiere agradecerte por ser mi amiga , por escucharme cuando nadie mas lo hace , por no jusgarme ni a mi ni a mis gustos , por que a pesar de mi edad decidiste ser mi amiga , por contarme lo que te pasa , por simplemente ser tu y por hacerme reir , que sepas que nunca te olvidare y aunque estemos lejos siempre pienso en ti y te admiro mucho , cuidate que pases un lindo cumpleaños y que cumplas muchos mas , te prometo que algun dia ire a visitarte baiiiii tqm💖. </label>
+            <button class="next-btn" type="button" data-next="0">Reiniciar</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
